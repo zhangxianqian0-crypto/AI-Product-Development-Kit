@@ -5,9 +5,9 @@ description: AI Agent 产品的 Web 前端技术栈与交付规范：默认栈�
 
 # AI Agent 产品 Web 前端技术栈与交付规范
 
-> 来源：idea-to-launch-kit《AI Agent 产品 Vibe Coding 通用前端技术栈手册》V1.2，已剥离工具包专属流程（阶段编号、`verify.sh`、证据包、是否表）。手册更新时按插件 README 的同步清单核对本技能。
+> 来源：AI产品开发工具包《AI Agent 产品 Vibe Coding 通用前端技术栈手册》V1.2，已剥离工具包专属流程（阶段编号、`verify.sh`、证据包、是否表）。手册更新时按插件 README 的同步清单核对本技能。
 
-**在 idea-to-launch-kit 工作区里时**（当前目录或上级有 `AGENTS.md` 且有 `docs/手册/`）：以 `AGENTS.md` 和前端手册为准，本技能不另起流程；两者措辞不一致时按工具包执行，并把差异告诉用户。
+**在 AI产品开发工具包 工作区里时**（当前目录或上级有 `AGENTS.md` 且有 `docs/手册/`）：以 `AGENTS.md` 和前端手册为准，本技能不另起流程；两者措辞不一致时按工具包执行，并把差异告诉用户。
 
 ## 为什么 Agent 产品的前端要单独讲
 

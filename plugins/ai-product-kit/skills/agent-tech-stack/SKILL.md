@@ -1,13 +1,13 @@
 ---
 name: agent-tech-stack
-description: 以 LLM 为核心的 AI Agent 产品（智能写作、知识库问答、数据分析 Agent、流程自动化、多媒体创作等）的后端技术基线与工程规范：默认技术栈（Python 3.12 + FastAPI + Pydantic + pytest）、哪些模块按需才引入、强制工程底线（密钥、持久化、模型调用容错、输出校验、SSE 收尾、上传安全、数据归属）、双层验收（mock 测试 + 真实模型冒烟），以及技术适配声明和阶段开发文档模板。只要是在搭建、开发、改造或评审一个 AI 产品 / Agent 的后端，在为它做技术选型、定目录结构、设计 API 或 SSE、写模型调用和 Prompt、设计持久化，或者想确认"做到什么程度才算可以交付"，都要使用这个技能，即使用户没说"技术栈""规范"这些词。它和 agent-builder 互补：agent-builder 管按方案一步步做出 Agent，本技能管用什么栈、守什么底线、怎么验收。前端界面用 agent-frontend-stack。
+description: 以 LLM 为核心的 AI Agent 产品（智能写作、知识库问答、数据分析 Agent、流程自动化、多媒体创作等）的后端技术基线与工程规范：默认技术栈（Python 3.12 + FastAPI + Pydantic + pytest）、哪些模块按需才引入、强制工程底线（密钥、持久化、模型调用容错、输出校验、SSE 收尾、上传安全、数据归属）、双层验收（mock 测试 + 真实模型冒烟），以及技术适配声明和阶段开发文档模板。只要是在搭建、开发、改造或评审一个 AI 产品 / Agent 的后端，在为它做技术选型、定目录结构、设计 API 或 SSE、写模型调用和 Prompt、设计持久化，或者想确认"做到什么程度才算可以交付"，都要使用这个技能，即使用户没说"技术栈""规范"这些词。前端界面用 agent-frontend-stack。
 ---
 
 # AI Agent 产品后端技术基线与工程规范
 
-> 来源：idea-to-launch-kit《AI Agent 产品 Vibe Coding 通用技术栈手册》V2.4，已剥离工具包专属流程（阶段编号、`verify.sh`、证据包、是否表）。手册更新时按插件 README 的同步清单核对本技能。
+> 来源：AI产品开发工具包《AI Agent 产品 Vibe Coding 通用技术栈手册》V2.4，已剥离工具包专属流程（阶段编号、`verify.sh`、证据包、是否表）。手册更新时按插件 README 的同步清单核对本技能。
 
-**在 idea-to-launch-kit 工作区里时**（当前目录或上级有 `AGENTS.md` 且有 `docs/手册/`）：以 `AGENTS.md` 和手册为准，本技能不另起流程；两者措辞不一致时按工具包执行，并把差异告诉用户。
+**在 AI产品开发工具包 工作区里时**（当前目录或上级有 `AGENTS.md` 且有 `docs/手册/`）：以 `AGENTS.md` 和手册为准，本技能不另起流程；两者措辞不一致时按工具包执行，并把差异告诉用户。
 
 ## 这个技能要解决什么
 
@@ -155,7 +155,7 @@ description: 以 LLM 为核心的 AI Agent 产品（智能写作、知识库问�
 | `references/engineering-rules.md` | 写 API、SSE、持久化、模型调用、Prompt、配置、文件处理之前；评审代码时 |
 | `references/validation.md` | 写测试、写冒烟脚本、定效果标准、做阶段验收时 |
 | `references/templates.md` | 第一次动手前写《技术适配声明》、每阶段写技术开发文档、整理需求缺口时 |
-| `references/harness-mapping.md` | 用户带着 Agent 工坊的 `方案.md`（s01–s17 组件选型）来时 |
+| `references/harness-mapping.md` | 用户提供了 `方案.md`（s01–s17 组件选型）来时 |
 | `references/production.md` | 从本地 MVP 往正式上线迁移、评估生产基础设施时 |
 
 ## 你可以自主做的事

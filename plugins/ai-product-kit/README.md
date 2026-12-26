@@ -1,4 +1,6 @@
-# idea-to-launch 插件
+# AI产品开发工具包 · Claude Code 插件
+
+[张先千](https://github.com/zhangxianqian0-crypto) 维护 · [返回工具包](../../README.md)
 
 把工具包里的两份技术手册剥离流程后，做成两个可以在任何 AI 产品项目里用的 Claude Code 技能。
 
@@ -14,15 +16,14 @@
 在 Claude Code 里：
 
 ```text
-/plugin marketplace add hubooooooo/idea-to-launch-kit
-/plugin install idea-to-launch@idea-to-launch-kit
+/plugin marketplace add zhangxianqian0-crypto/AI-Product-Development-Kit
+/plugin install ai-product-kit@zxq-product-tools
 ```
 
-## 和工具包、agent-workshop 的关系
+## 在项目中使用
 
 - **工具包本身不变**：规则仍在 `AGENTS.md` 和 `docs/手册/`，支持 Claude Code、Codex、Pi 等任何编码工具。插件只是给 Claude Code 用户多一个入口。
 - **在工具包工作区里**：两个技能检测到 `AGENTS.md` 和 `docs/手册/` 时，以工具包规则为准，不另起流程。
-- **和 agent-workshop 互补**：`agent-prd` 产出 PRD 与方案，`agent-builder` 按方案做出 Agent；本插件提供做的时候用什么栈、守什么底线、怎么验收。
 
 ## 剥离了什么
 

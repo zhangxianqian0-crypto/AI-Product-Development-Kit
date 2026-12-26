@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 354" width="1200" height="354" role="img" aria-labelledby="title desc">
+  <title id="title">AI产品开发工具包 · 张先千</title>
+  <desc id="desc">三层电路板上刻着千字，从需求整理到产品上线。</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#092831"/><stop offset="1" stop-color="#103f46"/></linearGradient>
+    <linearGradient id="top" x2=".9" y2=".55"><stop stop-color="#e5ffe7"/><stop offset="1" stop-color="#5be0bf"/></linearGradient>
+    <linearGradient id="edge"><stop stop-color="#268b80"/><stop offset=".5" stop-color="#237568"/><stop offset=".51" stop-color="#155353"/><stop offset="1" stop-color="#24786f"/></linearGradient>
+    <pattern id="mesh" width="92" height="46" patternUnits="userSpaceOnUse"><path d="M0 0L92 46M0 46L92 0" fill="none" stroke="#8dfbe2" stroke-opacity=".15"/></pattern>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".8" stop-color="white"/></linearGradient>
+    <mask id="mask"><rect width="1200" height="354" fill="url(#fade)"/></mask>
+    <path id="face" d="M-145 -7L-15 -72Q0 -79 15 -72L145 -7Q159 0 145 7L15 72Q0 79 -15 72L-145 7Q-159 0 -145 -7Z"/>
+    <g id="board" stroke="#78d8bc" stroke-width="1.6">
+      <path d="M-152 0V16Q-152 20 -145 23L-15 88Q0 95 15 88L145 23Q152 20 152 16V0" fill="url(#edge)"/>
+      <use xlink:href="#face" fill="currentColor"/>
+      <path d="M-123 26l30 15M94 40l9 -4.5m8 -4l9 -4.5" stroke="#b3efcf" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <path id="star" d="M0 -17Q1 -1 15 0Q1 1 0 17Q-1 1 -15 0Q-1 -1 0 -17" fill="#ffb75b"/>
+    <path id="qian" d="M-44 -25L41 -47M-57 1H57M0 -34V55" fill="none" stroke="#0d3539" stroke-width="16" stroke-linecap="round"/>
+  </defs>
+  <rect width="1200" height="354" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="354" rx="22" fill="url(#mesh)" mask="url(#mask)"/>
+  <g transform="translate(926 120)">
+    <g stroke="#66cdae" stroke-width="2" fill="none">
+      <path d="M-300 172l116 -58v-23l97 -48M-220 196l66 -33v-18l46 -23M95 15l101 -51v-22l38 -19M130 120l44 -22l47 24"/>
+      <path d="M-234 -36l78 39v37L98 167v20M62 -88v45l134 67v44l55 28" stroke-dasharray="4 5"/>
+    </g>
+    <g fill="#ffbb68"><circle cx="-300" cy="172" r="5"/><circle cx="234" cy="-77" r="5"/><circle cx="221" cy="122" r="5"/></g>
+    <g fill="#81dec1"><circle cx="-220" cy="196" r="4"/><circle cx="-234" cy="-36" r="4"/><circle cx="62" cy="-88" r="4"/></g>
+    <use xlink:href="#face" y="136" fill="#062c31" opacity=".7"/>
+    <use xlink:href="#board" y="102" color="#124e50"/>
+    <use xlink:href="#board" y="51" color="#34978b"/>
+    <use xlink:href="#board" color="#9aeacb"/>
+    <use xlink:href="#face" fill="url(#top)"/>
+    <use xlink:href="#qian" transform="matrix(1 .5 -1 .5 0 0)"/>
+    <use xlink:href="#star" x="-157" y="-61"/><use xlink:href="#star" x="181" y="152"/>
+    <use xlink:href="#star" transform="translate(-180 75) scale(.65)"/>
+  </g>
+  <g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+    <g transform="translate(68 55)"><rect width="40" height="40" rx="10" fill="#86efca"/><use xlink:href="#qian" transform="translate(20 20) scale(.21)"/></g>
+    <text x="126" y="84" fill="#a8ebd6" font-size="22" font-family="Arial,sans-serif" font-weight="bold" letter-spacing="3">ZHANG XIANQIAN</text>
+    <text x="64" y="191" fill="#f1fff8" font-size="72" font-weight="bold">AI产品开发工具包</text>
+    <text x="69" y="249" fill="#b8dbd7" font-size="28" letter-spacing="1">从第一份需求文档，到第一个可用版本</text>
+    <path d="M70 294h38" stroke="#ffb75b" stroke-linecap="round" stroke-width="5"/>
+    <text x="124" y="302" font-size="21" fill="#e0f6eb">张先千  /  产品设计与开发</text>
+  </g>
+</svg>
