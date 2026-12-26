@@ -188,7 +188,7 @@ advance() { # $1 当前 $2 下一阶段
 show_status() {
   local st status
   st="$(sget 阶段)"; status="$(sget 状态)"; stage_info "$st"
-  line; say "AI产品开发工具包  /  张先千维护"; say "产品：${PRODUCT}"; say "阶段：${st}　　状态：${status}"
+  line; say "AI产品开发工具包  /  张先千"; say "产品：${PRODUCT}"; say "阶段：${st}　　状态：${status}"
   [ -n "$(sget 工具)" ] && say "编码工具：$(tool_name "$(sget 工具)")"
   [ "$st" != "完成" ] && { say "本阶段要交：${OUT}"; say "本阶段你要做：${PM}"; }
   line

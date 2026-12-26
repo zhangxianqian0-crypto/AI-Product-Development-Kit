@@ -1,4 +1,4 @@
-![AI产品开发工具包 · 张先千维护](assets/cover.svg)
+![AI产品开发工具包 · 张先千](assets/cover.svg)
 
 <div align="center">
 
@@ -81,4 +81,4 @@ bash verify.sh "我的第一个产品" 阶段2-1
 
 ---
 
-由 [张先千](https://github.com/zhangxianqian0-crypto) 维护　·　[灵感档案室](https://zhangxianqian0-crypto.github.io/zhangxianqian0-crypto/)　·　[MIT 许可证](./LICENSE)
+[张先千](https://github.com/zhangxianqian0-crypto) · 本版产品设计与开发　·　[灵感档案室](https://zhangxianqian0-crypto.github.io/zhangxianqian0-crypto/)　·　[MIT 许可证](./LICENSE)

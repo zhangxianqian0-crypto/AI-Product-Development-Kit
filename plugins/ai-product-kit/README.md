@@ -1,6 +1,6 @@
 # AI产品开发工具包 · Claude Code 插件
 
-[张先千](https://github.com/zhangxianqian0-crypto) 维护 · [返回工具包](../../README.md)
+[张先千](https://github.com/zhangxianqian0-crypto) · 本版产品设计与开发 · [返回工具包](../../README.md)
 
 把工具包里的两份技术手册剥离流程后，做成两个可以在任何 AI 产品项目里用的 Claude Code 技能。
 

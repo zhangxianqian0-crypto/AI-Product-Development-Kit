@@ -3,7 +3,7 @@
   "version": "0.2.0",
   "description": "AI产品开发工具包 · 后端技术选型、前端交互设计与交付验收，包含 agent-tech-stack 和 agent-frontend-stack 两项技能。",
   "author": {
-    "name": "张先千（版本维护）",
+    "name": "张先千",
     "url": "https://github.com/zhangxianqian0-crypto"
   },
   "homepage": "https://github.com/zhangxianqian0-crypto/AI-Product-Development-Kit",
